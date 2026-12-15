@@ -56,7 +56,7 @@ const machineReadableResources = [
     label: "Publication BibTeX",
     href: "/publications.bib",
     type: "application/x-bibtex",
-    description: "BibTeX entries for peer-reviewed papers.",
+    description: "BibTeX entries for papers and preprints.",
   },
   {
     label: "Publication JSON",
@@ -121,32 +121,34 @@ const naturalCitation = paper => {
   const parts = [
     authors,
     `"${paper.title}"`,
-    venue ? `in Proc. ${venue}` : "",
+    paper.arxiv_id ? `arXiv:${paper.arxiv_id}` : venue ? `in Proc. ${venue}` : "",
     location,
   ].filter(Boolean);
 
   if (paper.pages) parts.push(`pp. ${paper.pages.replace("--", "-")}`);
   if (paper.doi) parts.push(`doi: ${paper.doi}`);
-  else parts.push("to appear");
+  else if (!paper.arxiv_id) parts.push("to appear");
 
   return `${parts.join(", ")}.`;
 };
 
 const generateBibTeX = paper => {
   const lines = [
-    `@inproceedings{${citationKey(paper)},`,
+    `@${paper.arxiv_id ? "misc" : "inproceedings"}{${citationKey(paper)},`,
     `  author    = {${paper.authors.map(toBibTeXAuthor).join(" and ")}},`,
     `  title     = {{${paper.title}}},`,
   ];
 
-  if (paper.venue) lines.push(`  booktitle = {${paper.venue}},`);
+  if (paper.arxiv_id) {
+    lines.push(`  eprint    = {${paper.arxiv_id}},`, "  archivePrefix = {arXiv},");
+  } else if (paper.venue) lines.push(`  booktitle = {${paper.venue}},`);
   lines.push(`  year      = {${paper.year}},`);
   lines.push(`  month     = {${paper.month}},`);
   if (paper.pages) lines.push(`  pages     = {${paper.pages}},`);
   if (paper.address) lines.push(`  address   = {${paper.address}},`);
   if (paper.doi) lines.push(`  doi       = {${paper.doi}},`);
   if (!paper.doi && paper.link_href) lines.push(`  url       = {${paper.link_href}},`);
-  if (!paper.doi) lines.push("  note      = {To appear},");
+  if (!paper.doi && !paper.arxiv_id) lines.push("  note      = {To appear},");
   lines.push("}");
 
   return lines.join("\n");
@@ -247,7 +249,7 @@ ${researchKeywords.map(keyword => `- ${keyword}`).join("\n")}
 
 ${resourceList}
 
-## Peer-Reviewed Papers
+## Papers and Preprints
 
 ${paperList}
 `;

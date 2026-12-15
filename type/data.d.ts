@@ -41,6 +41,7 @@ export type JsonPapers = {
   index_me?: number;
   venue?: string;
   venue_short?: string;
+  arxiv_id?: string;
   core_rank?: string;
   doi?: string;
   pages?: string;

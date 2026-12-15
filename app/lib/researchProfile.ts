@@ -58,7 +58,7 @@ export const machineReadableResources = [
     label: "Publication BibTeX",
     href: "/publications.bib",
     type: "application/x-bibtex",
-    description: "BibTeX entries for peer-reviewed papers.",
+    description: "BibTeX entries for papers and preprints.",
   },
   {
     label: "Publication JSON",
