@@ -103,5 +103,17 @@
     "link_href": "https://arxiv.org/abs/2602.17084",
     "link_label": "arXiv",
     "tags": ["peer_reviewed", "international", "msr", "core_a"]
+  },
+  {
+    "year": 2026,
+    "month": 12,
+    "title": "An Empirical Evaluation of CWE-Specific Experts for Line-Level Vulnerability Localization",
+    "authors": ["Kazuma Yamasaki", "Kazumasa Shimari", "Kenichi Matsumoto"],
+    "index_me": 1,
+    "venue": "arXiv:2612.19705",
+    "arxiv_id": "2612.19705",
+    "link_href": "https://arxiv.org/abs/2612.19705",
+    "link_label": "arXiv",
+    "tags": ["first_author", "preprint"]
   }
 ]

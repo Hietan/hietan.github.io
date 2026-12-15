@@ -3,6 +3,21 @@
   "generatedFrom": "app/data/json/research/papers.json",
   "publications": [
     {
+      "citationKey": "yamasaki2026an",
+      "anchor": "https://www.hietan.com/#paper-yamasaki2026an",
+      "title": "An Empirical Evaluation of CWE-Specific Experts for Line-Level Vulnerability Localization",
+      "authors": ["Kazuma Yamasaki", "Kazumasa Shimari", "Kenichi Matsumoto"],
+      "authorPosition": 1,
+      "venue": "arXiv:2612.19705",
+      "year": 2026,
+      "month": 12,
+      "datePublished": "2026-12",
+      "url": "https://arxiv.org/abs/2612.19705",
+      "sourceUrl": "https://arxiv.org/abs/2612.19705",
+      "tags": ["first_author", "preprint"],
+      "citation": "K. Yamasaki, K. Shimari, and K. Matsumoto, \"An Empirical Evaluation of CWE-Specific Experts for Line-Level Vulnerability Localization\", arXiv:2612.19705, Dec., 2026."
+    },
+    {
       "citationKey": "monno2026how",
       "anchor": "https://www.hietan.com/#paper-monno2026how",
       "title": "How Do Developers Use Migration Guides? A Case Study of Log4j",

@@ -38,10 +38,19 @@ For citation and research discovery, this site exposes machine-readable publicat
 
 - [LLM guide](https://www.hietan.com/llms.txt): A short guide for AI assistants and crawlers.
 - [Research profile Markdown](https://www.hietan.com/research.md): A Markdown profile with research summary and paper list.
-- [Publication BibTeX](https://www.hietan.com/publications.bib): BibTeX entries for peer-reviewed papers.
+- [Publication BibTeX](https://www.hietan.com/publications.bib): BibTeX entries for papers and preprints.
 - [Publication JSON](https://www.hietan.com/publications.json): Structured publication metadata for tools and AI systems.
 
-## Peer-Reviewed Papers
+## Papers and Preprints
+
+### An Empirical Evaluation of CWE-Specific Experts for Line-Level Vulnerability Localization
+- Authors: Kazuma Yamasaki; Kazumasa Shimari; Kenichi Matsumoto
+- Venue: arXiv:2612.19705
+- Date: 2026-12
+- Citation key: yamasaki2026an
+- Citation: K. Yamasaki, K. Shimari, and K. Matsumoto, "An Empirical Evaluation of CWE-Specific Experts for Line-Level Vulnerability Localization", arXiv:2612.19705, Dec., 2026.
+- URL: https://arxiv.org/abs/2612.19705
+- Tags: first_author, preprint
 
 ### How Do Developers Use Migration Guides? A Case Study of Log4j
 - Authors: Takahiro Monno; Kazumasa Shimari; Tetsuya Kanda; Kazuma Yamasaki; Kenichi Matsumoto

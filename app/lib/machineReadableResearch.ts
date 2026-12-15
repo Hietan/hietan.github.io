@@ -103,7 +103,7 @@ ${researchKeywords.map(keyword => `- ${keyword}`).join("\n")}
 
 ${resourceList}
 
-## Peer-Reviewed Papers
+## Papers and Preprints
 
 ${paperList}
 `;
@@ -209,7 +209,7 @@ export const generatePersonJsonLd = (locale: SiteLocale, text: ProfilePageText) 
               : {"@type": "Person", name: author}
           )),
           datePublished: getPaperDatePublished(paper),
-          isPartOf: paper.venue ? {
+          isPartOf: paper.venue && !paper.arxiv_id ? {
             "@type": "PublicationIssue",
             name: paper.venue,
           } : undefined,
